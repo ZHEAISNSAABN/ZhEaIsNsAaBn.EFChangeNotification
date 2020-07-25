@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="3.1.2" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.1" />
+    <PackageReference Include="ZhEaIsNsAaBn.AutoMap" Version="2.0.0" />
+    <PackageReference Include="ZhEaIsNsAaBn.Exceptions" Version="2.0.0" />
+    <PackageReference Include="ZhEaIsNsAaBn.Exceptions.Try" Version="2.0.0" />
+  </ItemGroup>
+
+</Project>
